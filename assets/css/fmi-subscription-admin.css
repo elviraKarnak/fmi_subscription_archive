@@ -1,0 +1,295 @@
+/* 13-02-2024==Start*/
+.table_wrap {
+  display: block;
+  text-align: left;
+  width: 90%;
+  margin: auto;
+}
+
+/* 13-02-2024==End*/
+.table_wrap .btn {
+  display: inline-block;
+  font-weight: 400;
+  color: #212529;
+  text-align: center;
+  vertical-align: middle;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+  background-color: transparent;
+  border: 1px solid transparent;
+  padding: 0.375rem 0.75rem;
+  font-size: 1rem;
+  line-height: 1.5;
+  border-radius: 0.25rem;
+  transition: color .15s ease-in-out, background-color .15s ease-in-out, border-color .15s ease-in-out, box-shadow .15s ease-in-out;
+}
+
+/* 13-02-2024===Start*/
+
+.table_wrap .btn-success {
+  color: #fff;
+  background-color: #70af03;
+  border-color: #70af03;
+}
+
+.table_wrap .btn-primary {
+  color: #fff;
+  background-color: #007bff;
+  border-color: #007bff;
+}
+
+.table_wrap .btn-danger {
+  color: #fff;
+  background-color: #dc3545;
+  border-color: #dc3545;
+}
+
+/* 13-02-2024====Start*/
+.table_wrap .btn-info {
+  color: #fff;
+  background-color: #70af03;
+  border-color: #70af03;
+}
+
+.rwd-table {
+
+  min-width: 300px;
+  max-width: 100%;
+  border-collapse: collapse;
+}
+
+/* 13-02-2024 */
+.rwd-table thead tr:first-child {
+  border-top: none;
+  background: #70af03;
+  color: #fff;
+}
+
+/* 13-02-2024 */
+.rwd-table tr {
+  border-top: 1px solid #ddd;
+  border-bottom: 1px solid #ddd;
+  background-color: #f5f9fc;
+}
+
+.rwd-table tr:nth-child(odd):not(:first-child) {
+  background-color: #ebf3f9;
+}
+
+.rwd-table th {
+  display: none;
+}
+
+.rwd-table td {
+  display: block;
+}
+
+.rwd-table td:first-child {
+  margin-top: .5em;
+}
+
+.rwd-table td:last-child {
+  margin-bottom: .5em;
+}
+
+.rwd-table td:before {
+  content: attr(data-th) ": ";
+  font-weight: bold;
+  width: 120px;
+  display: inline-block;
+  color: #000;
+}
+
+.rwd-table th,
+.rwd-table td {
+  text-align: left;
+}
+
+.rwd-table {
+  color: #333;
+  border-radius: .4em;
+  overflow: hidden;
+}
+
+.rwd-table tr {
+  border-color: #bfbfbf;
+}
+
+.rwd-table th,
+.rwd-table td {
+  padding: .5em 1em;
+}
+
+.add_form_data,
+.update_form_data {
+  display: none;
+}
+
+/* =-=-=-=-29-09-2023=-Start=-=-=-- */
+table.fmi_subscription_plans_table {
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+.add_data.table_small_width {
+  margin-bottom: 20px;
+}
+
+form.add_subscriptions_plan {
+  background: #fff;
+  padding: 30px;
+  box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+}
+
+form.add_subscriptions_plan input[type=text] {
+  width: 40%;
+  padding: 10px;
+  border-radius: 30px;
+  outline: 0;
+  box-shadow: none;
+  border: 1px solid #70af02;
+}
+
+form.add_subscriptions_plan .buttons_container {
+  margin-top: 20px;
+  display: flex;
+  gap: 20px;
+}
+
+.table_wrap .btn {
+  cursor: pointer;
+}
+
+.page-template-template-fmi-subscription table th.product-name {
+  flex-basis: 13%;
+}
+
+/* =-=-=-=-29-09-2023=-end=-=-=-- */
+
+
+/* 13-02-2024======Start*/
+form.update_subscriptions_plan input {
+  border: 1px solid #70af03;
+  border-radius: 20px;
+  height: 40px;
+  width: 50%;
+}
+
+form.update_subscriptions_plan div {
+  margin: 10px 0;
+}
+
+form.update_subscriptions_plan {
+  background: #fff;
+  padding: 10px;
+  border-radius: 5px;
+}
+
+.pagination_sub {
+  border: 1px solid #bfbfbf;
+  display: flex;
+  margin: auto;
+  max-width: 180px;
+  width: 100%;
+  padding: 0 10px;
+  border-radius: 7px;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+}
+
+.pagination_sub .page-numbers {
+  background: #70af03;
+  margin: 5px 7px;
+  padding: 5px 10px;
+  box-sizing: border-box;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.pagination_sub .page-numbers.current {
+  background: #fff;
+  color: #000;
+}
+
+table.fmi_subscription_plans_table td.active {
+  color: #70af03;
+  font-weight: 600;
+}
+
+table.fmi_subscription_plans_table td.completed {
+  font-weight: 600;
+}
+form.update_subscriptions_plan > div:first-child div {
+    width: 100%;
+    display: flex;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.view_sub_order{
+  background: #70af03;
+  color: #fff;
+  padding: 6px 10px 10px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+
+/* 13-02-2024======End*/
+
+
+@media screen and (max-width: 601px) {
+  .rwd-table tr:nth-child(2) {
+    border-top: none;
+  }
+}
+
+@media screen and (min-width: 600px) {
+  .rwd-table tr:hover:not(:first-child) {
+    background-color: #d8e7f3;
+  }
+
+  .rwd-table td:before {
+    display: none;
+  }
+
+  .rwd-table th,
+  .rwd-table td {
+    display: table-cell;
+    padding: .25em .5em;
+  }
+
+  .rwd-table th:first-child,
+  .rwd-table td:first-child {
+    padding-left: 0;
+  }
+
+  .rwd-table th:last-child,
+  .rwd-table td:last-child {
+    padding-right: 0;
+  }
+
+  .rwd-table th,
+  .rwd-table td {
+    padding: 1em !important;
+  }
+}
+.cancel_subscriptions_admin{
+  border: 0;
+  outline: 0;
+  position: relative;
+  top: -6px;
+}
+
+.skip_admin_sub:disabled,
+.cancel_subscriptions_admin:disabled{
+opacity: 0.2;
+background: #000;
+}

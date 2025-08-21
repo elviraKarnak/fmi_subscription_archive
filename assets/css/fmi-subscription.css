@@ -1,0 +1,909 @@
+/* =-=-29-09-2023=-==-=-=-Subscription-box-popup=-==-=-29-09-2023-=-== */
+
+/* --=-=---radio button=-=-=-=-Start */
+.page-template-template-unique-product-listing .chekoutmodel_modal_wrap form,
+.page-my-account .chekoutmodel_modal_wrap form,
+.page-template-template-fmi_chekout .chekoutmodel_modal_wrap form {
+    --background: #ffffff;
+    --text: #414856;
+    --radio: #7C96B2;
+    --radio-checked: #5a8f03;
+    --radio-size: 20px;
+    color: var(--text);
+    position: relative;
+
+}
+
+.page-template-template-unique-product-listing .chekoutmodel_modal_wrap form label,
+.page-my-account .chekoutmodel_modal_wrap form label,
+.page-template-template-fmi_chekout .chekoutmodel_modal_wrap form label {
+    cursor: pointer;
+    font-size: 14px;
+    color: #70af03d1;
+}
+
+.page-template-template-unique-product-listing .chekoutmodel_modal_wrap form input[type="radio"],
+.page-my-account .chekoutmodel_modal_wrap form input[type="radio"],
+.page-template-template-fmi_chekout .chekoutmodel_modal_wrap form input[type="radio"] {
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    position: relative;
+    height: var(--radio-size);
+    width: var(--radio-size);
+    outline: none;
+    margin: 0;
+    cursor: pointer;
+    border: 2px solid var(--radio);
+    background: transparent;
+    border-radius: 50%;
+    display: grid;
+    justify-self: end;
+    justify-items: center;
+    align-items: center;
+    overflow: hidden;
+    transition: border .5s ease;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 5px;
+}
+
+.page-template-template-unique-product-listing .chekoutmodel_modal_wrap form input[type="radio"]::before,
+.page-template-template-unique-product-listing .chekoutmodel_modal_wrap form input[type="radio"]::after,
+.page-my-account .chekoutmodel_modal_wrap form input[type="radio"]::before,
+.page-my-account .chekoutmodel_modal_wrap form input[type="radio"]::after,
+.page-template-template-fmi_chekout .chekoutmodel_modal_wrap form input[type="radio"]::before,
+.page-template-template-fmi_chekout .chekoutmodel_modal_wrap form input[type="radio"]::after {
+    content: "";
+    display: flex;
+    justify-self: center;
+    border-radius: 50%;
+}
+
+.page-template-template-unique-product-listing .chekoutmodel_modal_wrap form input[type="radio"]::before,
+.page-my-account .chekoutmodel_modal_wrap form input[type="radio"]::before,
+.page-template-template-fmi_chekout .chekoutmodel_modal_wrap form input[type="radio"]::before {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: var(--background);
+    z-index: 1;
+    opacity: var(--opacity, 1);
+}
+
+.page-template-template-unique-product-listing .chekoutmodel_modal_wrap form input[type="radio"]::after,
+.page-my-account .chekoutmodel_modal_wrap form input[type="radio"]::after,
+.page-template-template-fmi_chekout .chekoutmodel_modal_wrap form input[type="radio"]::after {
+    position: relative;
+    width: calc(100% /2);
+    height: calc(100% /2);
+    background: var(--radio-checked);
+    top: var(--y, 100%);
+    transition: top 0.5s cubic-bezier(0.48, 1.97, 0.5, 0.63);
+}
+
+.page-template-template-unique-product-listing .chekoutmodel_modal_wrap form input[type="radio"]:checked,
+.page-my-account .chekoutmodel_modal_wrap form input[type="radio"]:checked,
+.page-template-template-fmi_chekout .chekoutmodel_modal_wrap form input[type="radio"]:checked {
+    --radio: var(--radio-checked);
+}
+
+.page-template-template-unique-product-listing .chekoutmodel_modal_wrap form input[type="radio"]:checked::after,
+.page-my-account .chekoutmodel_modal_wrap form input[type="radio"]:checked::after,
+.page-template-template-fmi_chekout .chekoutmodel_modal_wrap form input[type="radio"]:checked::after {
+    --y: 0%;
+    animation: stretch-animate .3s ease-out .17s;
+}
+
+.page-template-template-unique-product-listing .chekoutmodel_modal_wrap form input[type="radio"]:checked::before,
+.page-my-account .chekoutmodel_modal_wrap form input[type="radio"]:checked::before,
+.page-template-template-fmi_chekout .chekoutmodel_modal_wrap form input[type="radio"]:checked::before {
+    --opacity: 0;
+}
+
+.page-template-template-unique-product-listing .chekoutmodel_modal_wrap form input[type="radio"]:checked~input[type="radio"]::after,
+.page-my-account .chekoutmodel_modal_wrap form input[type="radio"]:checked~input[type="radio"]::after,
+.page-template-template-fmi_chekout .chekoutmodel_modal_wrap form input[type="radio"]:checked~input[type="radio"]::after {
+    --y: -100%;
+}
+
+.page-template-template-unique-product-listing .chekoutmodel_modal_wrap form input[type="radio"]:not(:checked)::before,
+.page-my-account form input[type="radio"]:not(:checked)::before,
+.page-template-template-fmi_chekout form input[type="radio"]:not(:checked)::before {
+    --opacity: 1;
+    transition: opacity 0s linear .5s;
+}
+
+
+@keyframes stretch-animate {
+    0% {
+        transform: scale(1, 1);
+    }
+
+    28% {
+        transform: scale(1.15, 0.85);
+    }
+
+    50% {
+        transform: scale(0.9, 1.1);
+    }
+
+    100% {
+        transform: scale(1, 1);
+    }
+}
+
+/* --=-=---radio button=-=-=-=-End */
+.page-template-template-unique-product-listing .chekoutmodel_modal button.cv-modal_keep_shipping,
+.page-template-template-unique-product-listing .chekoutmodel_modal button.cv-modal_changed_shipping,
+.page-my-account .chekoutmodel_modal button.cv-modal_keep_shipping,
+.page-my-account .chekoutmodel_modal button.cv-modal_changed_shipping,
+.page-template-template-fmi_chekout .chekoutmodel_modal button.cv-modal_changed_shipping,
+.page-template-template-fmi_chekout .chekoutmodel_modal button.cv-modal_keep_shipping {
+    height: auto;
+    width: auto;
+    padding: 0 10px;
+    line-height: 0;
+    margin-bottom: 0 !important;
+    margin-top: 15px;
+    border-radius: 10px;
+    font-size: 12px;
+}
+
+.page-template-template-unique-product-listing .chekoutmodel_modal_wrap,
+.page-my-account .chekoutmodel_modal_wrap,
+.page-template-template-fmi_chekout .chekoutmodel_modal_wrap {
+    padding: 16px 40px 18px 40px;
+    width: 41.7vw;
+    border-radius: 0px;
+}
+
+.page-template-template-unique-product-listing p.cv-modal_shipping_txt,
+.page-my-account p.cv-modal_shipping_txt,
+.page-template-template-fmi_chekout p.cv-modal_shipping_txt {
+    background: transparent;
+    color: #70af03;
+    font-size: 16px;
+    font-weight: 600;
+    padding: 10px 0;
+    border-radius: 20px;
+    display: block;
+    max-width: 240px;
+    float: none;
+    display: table;
+    width: 100%;
+    margin: 0px auto 15px;
+    position: relative;
+
+}
+
+/* .page-template-template-unique-product-listing p.cv-modal_shipping_txt::before {
+    content: "";
+    position: absolute;
+    top: -30px;
+    left: 130px;
+    width: 20px;
+    height: 41px;
+    background: #70af03;
+    border-left-width: 70px;
+    clip-path: polygon(50% 0%, 0% 100%, 84% 100%);
+    transform: rotate(14deg);
+} */
+
+/* =-=-29-09-2023=-==-=-=-Subscription-box-popup=-==-=-29-09-2023-=-== */
+
+/* =-=-29-09-2023=-==-=-=-Fmi-Cart-Page-Start=-==-=-29-09-2023-=-== */
+.page-template-template-fmi-subscription .col.large-7.pb-0 {
+    flex-basis: 100%;
+    max-width: 100%;
+}
+
+.page-template-template-fmi-subscription .cart-collaterals.large-5.col.pb-0 {
+    margin-left: auto;
+}
+
+.page-template-template-fmi-subscription td.product-remove {
+    width: 30px;
+    height: 30px;
+}
+
+.page-template-template-fmi-subscription a.remove {
+    width: 30px;
+    height: 30px;
+    max-width: 30px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #70af02;
+    color: #70af02;
+}
+
+/* =-=-29-09-2023=-==-=-=-Fmi-Cart-Page-End=-==-=-29-09-2023-=-== */
+.page-template-template-fmi_chekout .woocommerce-form-charges-toggle a.showcharges,
+.page-template-template-fmi_chekout .woocommerce-form-charges-toggle a.checkout-button.button {
+    width: 250px;
+    text-decoration: none;
+    border-radius: 4px;
+}
+
+.page-template-template-fmi_chekout .woocommerce-form-charges-toggle a.showcharges:hover,
+.page-template-template-fmi_chekout .woocommerce-form-charges-toggle a.checkout-button.button:hover {
+    color: #fff;
+}
+
+.page-template-template-fmi-subscription .cart-collaterals.large-4.col.pb-0 {
+    margin-left: auto;
+}
+
+.page-template-template-fmi-subscription .button.button.update_subscriptions {
+    margin-right: 0;
+}
+
+/*=-=-= 03-09-2023=--- */
+/* =-checkout-page=- */
+.page-template-template-fmi_chekout a.checkout-button {
+    width: 250px;
+    border-radius: 4px;
+    text-decoration: none;
+}
+
+/* -=-Subscription-page=-Start */
+.page-template-template-fmi-subscription table.customize_subscribtion_plan_table thead tr {
+    display: flex;
+    justify-content: flex-start;
+}
+
+.page-template-template-fmi-subscription table.customize_subscribtion_plan_table thead tr th:nth-child(1),
+.page-update-subscription-order table.customize_subscribtion_plan_table thead tr th:nth-child(1) {
+    flex-basis: 59%;
+}
+
+.page-template-template-fmi-subscription table.customize_subscribtion_plan_table thead tr th:nth-child(4),
+.page-update-subscription-order table.customize_subscribtion_plan_table thead tr th:nth-child(4) {
+    flex-basis: 10%;
+    text-align: center;
+}
+
+.page-template-template-fmi-subscription table.customize_subscribtion_plan_table thead tr th:nth-child(5),
+.page-update-subscription-order table.customize_subscribtion_plan_table thead tr th:nth-child(5) {
+    flex-basis: 10%;
+    text-align: center;
+}
+
+.page-template-template-fmi-subscription table.customize_subscribtion_plan_table thead tr th:nth-child(6),
+.page-update-subscription-order table.customize_subscribtion_plan_table thead tr th:nth-child(6) {
+    flex-basis: 25%;
+    text-align: center;
+}
+
+.page-template-template-fmi-subscription table.customize_subscribtion_plan_table thead tr th:nth-child(7),
+.page-update-subscription-order table.customize_subscribtion_plan_table thead tr th:nth-child(7) {
+    flex-basis: 20%;
+}
+
+.theme_button_green {
+    margin: 0 0 10px;
+    background: #70af02;
+    color: #fff;
+    position: relative;
+    display: inline-block;
+    text-transform: uppercase;
+    font-size: .97em;
+    letter-spacing: .03em;
+    touch-action: none;
+    cursor: pointer;
+    font-weight: bolder;
+    text-align: center;
+    text-decoration: none;
+    border: 1px solid transparent;
+    vertical-align: middle;
+    border-radius: 0;
+    text-shadow: none;
+    line-height: 2.4em;
+    min-height: 2.5em;
+    padding: 0 1.2em;
+    max-width: 100%;
+    transition: transform .3s, border .3s, background .3s, box-shadow .3s, opacity .3s, color .3s;
+    text-rendering: optimizeLegibility;
+    box-sizing: border-box;
+    border-radius: 4px;
+}
+
+.subscription_oder_itemremove {
+    cursor: pointer;
+}
+
+/* -=-Subscription-page=-End */
+
+/* =--=05-10-2023=-=- */
+.page-template-template-fmi-subscription table .cart_item td:nth-child(1),
+.page-update-subscription-order .cart_item td:nth-child(1) {
+    flex-basis: 5%;
+}
+
+.page-template-template-fmi-subscription table .cart_item td:nth-child(2),
+.page-update-subscription-order table .cart_item td:nth-child(2) {
+    width: 8%;
+    max-width: inherit;
+
+}
+
+.page-template-template-fmi-subscription table .cart_item td:nth-child(3),
+.page-update-subscription-order table .cart_item td:nth-child(3) {
+    flex-basis: 22%;
+}
+
+.page-template-template-fmi-subscription table .cart_item td:nth-child(4),
+.page-update-subscription-order table .cart_item td:nth-child(4) {
+    flex-basis: 10%;
+    justify-content: center;
+}
+
+.page-template-template-fmi-subscription table .cart_item td:nth-child(5),
+.page-update-subscription-order table .cart_item td:nth-child(5) {
+    flex-basis: 10%;
+    justify-content: center;
+}
+
+.page-template-template-fmi-subscription table .cart_item td:nth-child(6),
+.page-update-subscription-order table .cart_item td:nth-child(6) {
+    flex-basis: 25%;
+    justify-content: center;
+}
+
+.page-template-template-fmi-subscription table .cart_item td:nth-child(7),
+.page-update-subscription-order table .cart_item td:nth-child(7) {
+    flex-basis: 20%;
+}
+
+
+.page-template-template-fmi-subscription table.customize_subscribtion_plan_table thead tr th:nth-child(2),
+.page-template-template-fmi-subscription table.customize_subscribtion_plan_table thead tr th:nth-child(3),
+.page-update-subscription-order table.customize_subscribtion_plan_table thead tr th:nth-child(2),
+.page-update-subscription-order table.customize_subscribtion_plan_table thead tr th:nth-child(3) {
+    display: none;
+}
+
+/* =-=-=-06-10-2023=-=-Start=-=- */
+.chekoutmodel_validation p.cv-modal_shipping_txt {
+    background: transparent;
+    width: 100%;
+    max-width: 94%;
+    color: #000;
+}
+
+form.product_searchfilter.ng-pristine.ng-valid {
+    width: 56%;
+}
+
+.select_subscription button.choose_subscription_global {
+    color: #271d19;
+    font-size: 14px;
+    text-transform: inherit;
+    border-radius: 4px;
+    margin-left: 20px !important;
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    position: relative;
+    text-decoration: underline;
+}
+
+.select_subscription button.choose_subscription_global::before {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: -6px;
+    background-image: url('https://flowermarketplace.com/wp-content/uploads/2024/04/dollar-image.png');
+    background-position: center;
+    background-size: auto;
+    background-repeat: no-repeat;
+    width: 20px;
+    height: 20px;
+    transform: translateY(-50%);
+}
+
+.page-template-template-fmi_chekout .cv-modal-quick-view label {
+    display: block;
+}
+
+.button_wrap_oder_update {
+    display: flex;
+    justify-content: space-between;
+}
+
+.page-template-template-fmi_chekout .wc-item-meta li:first-child {
+    display: none;
+}
+
+/* =-=-=-06-10-2023=-=-End=-=- */
+
+/* =-=-=-=-13-10-2023=-=-=-Start */
+.page-template-template-fmi_chekout table tbody tr td:first-child {
+    width: 70%;
+    justify-content: space-between;
+}
+
+.cus-product-quick-view .keep_shipping:hover,
+.chekoutmodel_modal_wrap .cv-modal_keep_shipping,
+.cus-product-quick-view .changed_shipping,
+.chekoutmodel_modal_wrap .cv-modal_changed_shipping {
+    background: #5a8f03;
+    padding: 0 10px;
+    line-height: 0;
+}
+
+.chekoutmodel_modal_wrap .cv-modal_changed_shipping {
+    color: #fff;
+}
+
+.chekoutmodel_modal_wrap button.cv-modal_changed_shipping {
+    float: right;
+}
+
+.page-template-template-fmi_chekout table thead tr th {
+    margin: 10px 0;
+    color: #000;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+.page-template-template-fmi_chekout table tbody tr td:first-child strong.product-quantity {
+    flex-grow: 1;
+    text-align: end;
+    padding-right: 90px;
+}
+
+.page-template-template-fmi_chekout .is-well.col-inner.entry-content.subdetailsbox {
+    margin-top: 20px;
+}
+
+.wrap_edit_suboder_h {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    flex-wrap: wrap;
+}
+
+.wrap_edit_suboder_h .rightrow .theme_button_green {
+    white-space: nowrap;
+}
+
+.rightrow {
+    flex: 0 30%;
+    display: flex;
+    flex-direction: column;
+}
+
+.subscription_oder_itemremove.disabled {
+    pointer-events: none;
+}
+
+
+/* =-=-=-=-13-10-2023=-=-=-End */
+/* =-=-=-=-16-10-2023=-=-=-Start */
+.custom_note {
+    position: relative;
+    padding: 0.75rem 1.25rem;
+    margin: 1rem 0;
+    border: 1px solid transparent;
+    border-radius: 0.25rem;
+}
+
+.warning .custom_note {
+    color: #856404;
+    background-color: #fff3cd;
+    border-color: #ffeeba;
+}
+
+.danger .custom_note {
+    color: #721c24;
+    background-color: #f8d7da;
+    border-color: #f5c6cb;
+}
+
+/* =-=-=-=-16-10-2023=-=-=-end */
+
+/* 22-02-2024===Start*/
+/* ac-page-accordion */
+.acc_container .subscribtion_prodct_items_inner {
+    display: flex;
+    flex-wrap: wrap;
+    margin-bottom: 10px;
+}
+
+.acc_container .subscribtion_prodct_items_inner .acc_wraper {
+    width: 70%;
+}
+
+.acc_container .subscribtion_prodct_items_inner .button_wrap_oder_update {
+    width: 30%;
+    padding-left: 10px;
+    gap: 10px;
+    margin-top: 5px;
+}
+
+.acc_container .subscribtion_prodct_items_inner .button_wrap_oder_update .theme_button_green {
+    white-space: nowrap;
+    font-size: 14px;
+    font-weight: 400;
+    padding: 0px 7px;
+    margin: 0;
+}
+
+
+.acc_container .subcription_oderitems table,
+.acc_container .subcription_oderitems thead,
+.acc_container .subcription_oderitems tr,
+.acc_container .subcription_oderitems th,
+.acc_container .subcription_oderitems tbody,
+.acc_container .subcription_oderitems td {
+    border: 1px solid #70af02;
+}
+
+.acc_container .subcription_oderitems {
+    border-collapse: collapse;
+    margin-bottom: 10px;
+    margin-top: 10px;
+}
+
+.acc_container .subcription_oderitems td.subcription_remove {
+    display: block;
+    text-align: -webkit-center;
+    border: none !important;
+    padding-right: 0;
+}
+
+/* 22-02-2024===End*/
+
+/* 07-03-2024====*/
+/* =-=-=-=-=-=22-09-2023=-=-=- */
+.cus-ei-product-modal,
+.chekoutmodel_modal {
+    visibility: hidden;
+    width: 0px;
+    height: 0px;
+    display: -ms-flexbox;
+    display: flex;
+    -ms-flex-pack: center;
+    justify-content: center;
+    -ms-flex-align: center;
+    align-items: center;
+    z-index: 1;
+    overflow-y: auto;
+}
+
+.cus-ei-product-modal.cus-ei-product-modal-active,
+.chekoutmodel_modal.chekoutmodel_modal_active {
+    visibility: visible;
+    position: fixed;
+    padding: 0 10px;
+    -webkit-box-sizing: border-box;
+    box-sizing: border-box;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, .5);
+    display: -ms-flexbox;
+    display: flex;
+    -ms-flex-pack: center;
+    justify-content: center;
+    -ms-flex-align: center;
+    align-items: center;
+    z-index: 9999;
+    overflow-y: auto;
+}
+
+.cus-ei-product-min-sec,
+.chekoutmodel_modal_wraper {
+    position: relative;
+    width: auto;
+    float: left;
+}
+
+.cus-ei-product-wrapper,
+.chekoutmodel_modal_wrap {
+    width: 57.7vw;
+    position: relative;
+    background: #fff;
+    /*left: -17.3%;
+    */
+    float: left;
+    padding: 50px 40px 18px 40px;
+    overflow: auto;
+    margin-top: 100px;
+    margin-bottom: 30px;
+}
+
+
+.cus-ei-product-cancel,
+.cv-modal-cancel {
+    position: absolute;
+    right: 6px;
+    top: 6px;
+    transform: scale(0.7);
+    cursor: pointer;
+}
+
+.cus-product-quick-view .keep_shipping,
+.chekoutmodel_modal_wrap .cv-modal_keep_shipping {
+    position: relative;
+    color: #fff !important;
+    background: #70af03;
+    margin-right: 0;
+    border: none;
+    border-radius: 0px;
+    padding: 10px 7px;
+    cursor: pointer;
+    float: left;
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.cus-product-quick-view .keep_shipping:hover,
+.chekoutmodel_modal_wrap .cv-modal_keep_shipping {
+    background: #5a8f03;
+}
+
+
+.page-template-template-unique-product-listing .chekoutmodel_modal button.cv-modal_keep_shipping {
+    height: auto;
+    width: auto;
+    padding: 0 10px;
+    line-height: 0;
+    margin-bottom: 0 !important;
+    margin-top: 15px;
+    border-radius: 10px;
+    font-size: 12px;
+}
+
+.cus-product-quick-view .keep_shipping,
+.chekoutmodel_modal_wrap .cv-modal_keep_shipping {
+    position: relative;
+    color: #fff;
+    background: #70af03;
+    margin-right: 0;
+    border: none;
+    border-radius: 0px;
+    padding: 10px 7px;
+    cursor: pointer;
+    float: left;
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.cus-product-quick-view .keep_shipping:hover,
+.chekoutmodel_modal_wrap .cv-modal_keep_shipping {
+    background: #5a8f03;
+}
+
+
+.cus-product-quick-view .changed_shipping,
+.chekoutmodel_modal_wrap .cv-modal_changed_shipping {
+    position: relative;
+    color: #fff;
+    background: #70af03;
+    margin-right: 0;
+    border: none;
+    border-radius: 0px;
+    padding: 10px 7px;
+    cursor: pointer;
+    float: right;
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.cus-product-quick-view .changed_shipping:hover,
+.chekoutmodel_modal_wrap .cv-modal_changed_shipping:hover {
+    background: #5a8f03;
+}
+
+body.home .chekoutmodel_modal.chekoutmodel_modelsubscription {
+    display: none;
+}
+
+/* 07-03-2024=======End*/
+
+/* 21-03-2024===Start*/
+.page-my-account .my-account .orderid_box span {
+    background-color: gainsboro;
+    display: block;
+    padding: 3px 3px;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: initial;
+}
+
+/* 21-03-2024===End*/
+
+/* =-=29-09-2023-=-=-=-responsive=-=-=-=-=- */
+@media screen and (min-width: 1400px) {
+    .page-my-account .my-account .orderid_box span{
+        white-space: nowrap;
+        padding: 11px 3px;
+    }
+}
+
+@media screen and (min-width: 1700px) {
+    /* .select_subscription button.choose_subscription_global {
+      width: 190px;
+    } */
+}
+
+@media only screen and (max-width: 1200px) {
+
+    .page-template-template-unique-product-listing .chekoutmodel_modal_wrap,
+    .page-my-account .chekoutmodel_modal_wrap,
+    .page-template-template-fmi_chekout .chekoutmodel_modal_wrap {
+        width: 60vw;
+    }
+
+    /* =-=-06-10-2023=-=- */
+    .select_subscription button.choose_subscription_global {
+        font-size: 12px;
+    }
+    .acc_container .subscribtion_prodct_items_inner .acc_wraper {
+        width: 50%;
+    }
+    .acc_container .subscribtion_prodct_items_inner .button_wrap_oder_update {
+        width: 50%;
+    }
+    .page-my-account .my-account .orderid_box span{
+        padding: 10px 3px; 
+    }
+    /* =-=-06-10-2023=-=- */
+}
+
+@media only screen and (max-width: 815px) {
+
+    .wrap_edit_suboder_h {
+        display: block;
+    }
+
+    .rightrow {
+        display: block;
+    }
+}
+
+@media only screen and (max-width: 768px) {
+
+    .page-template-template-unique-product-listing .chekoutmodel_modal_wrap,
+    .page-my-account .chekoutmodel_modal_wrap,
+    .page-template-template-fmi_chekout .chekoutmodel_modal_wrap {
+        width: 90vw;
+    }
+
+    /* 22-02-2024===Start*/
+    .acc_container .subscribtion_prodct_items_inner .acc_wraper {
+        width: 100%;
+    }
+
+    .acc_container .subscribtion_prodct_items_inner .button_wrap_oder_update {
+        width: 100%;
+        margin: 10px 0;
+        padding-left: 0;
+        justify-content: flex-start;
+    }
+
+    /* 22-02-2024===End*/
+}
+
+@media only screen and (max-width: 568px) {
+
+    .page-template-template-unique-product-listing .chekoutmodel_modal button.cv-modal_keep_shipping,
+    .page-template-template-unique-product-listing .chekoutmodel_modal button.cv-modal_changed_shipping,
+    .page-my-account .chekoutmodel_modal button.cv-modal_keep_shipping,
+    .page-my-account .chekoutmodel_modal button.cv-modal_changed_shipping {
+        width: 100%;
+        border-radius: 10px;
+    }
+
+    tr.woocommerce-cart-form__cart-item.cart_item td.product-name {
+        flex-basis: inherit;
+        flex-direction: column;
+    }
+
+    tr.woocommerce-cart-form__cart-item.cart_item {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    /* =-=-03-10-2023=-=- */
+    .page-template-template-fmi-subscription table.customize_subscribtion_plan_table thead tr {
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+    }
+
+    /* =-=-05-10-2023=-=-=- */
+    .page-template-template-fmi-subscription table .cart_item td:nth-child(1) {
+        flex-basis: 23%;
+    }
+
+    .page-template-template-fmi-subscription table .cart_item td:nth-child(3) {
+        flex-basis: 100%;
+        justify-content: center;
+        padding: 0;
+    }
+
+    /* =-=-=-13-10-2023=-=-S=- */
+    .page-template-template-fmi_chekout table tbody tr td:first-child strong.product-quantity {
+        padding-left: 40px;
+    }
+
+    /* =-=-=-13-10-2023=-=-E=- */
+}
+
+.acc_container {
+    width: 100%;
+    /* max-width: 600px; */
+    /* margin: 50px auto; */
+    margin: 0px auto;
+}
+
+.acc_container button.accordion {
+    width: 100%;
+    background-color: transparent;
+    border: none;
+    outline: none;
+    text-align: left;
+    padding: 5px 20px;
+    font-size: 1em;
+    color: #666666d9;
+    cursor: pointer;
+    transition: background-color 0.2s linear;
+    font-weight: 500;
+    border: 1px solid #70af02;
+    border-radius: 6px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.acc_container button.accordion:after {
+    font-family: FontAwesome;
+    /* content: "\f150"; */
+    content: "\f107";
+    font-family: "fontawesome";
+    font-size: 18px;
+    float: right;
+    color: #70af02;
+}
+
+.acc_container button.accordion.is-open:after {
+    /* content: "\f151"; */
+    content: "\f106";
+    color: #fff;
+}
+
+.acc_container button.accordion .button_text_acc {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: space-between;
+    width: 94%;
+}
+
+.acc_container button.accordion:hover,
+button.accordion.is-open {
+    background-color: #70af02;
+    color: #fff;
+}
+
+.acc_container button.accordion:hover::after {
+    color: #fff;
+}
+
+.acc_container .accordion-content {
+    background-color: white;
+    border-left: 1px solid whitesmoke;
+    border-right: 1px solid whitesmoke;
+    /* padding: 0 20px; */
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.2s ease-in-out;
+    margin-top: 0;
+    padding: 0;
+}

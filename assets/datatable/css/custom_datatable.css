@@ -1,0 +1,59 @@
+
+/* 26-03-2024===start*/
+body {
+    --sb-track-color: #232E33;
+    --sb-thumb-color: #70af03;
+    --sb-size: 6px;
+  }
+  
+#subscription_data_tables th {
+    color: #fff;
+    font-size: 14px;
+    font-weight: 500;
+    white-space: nowrap;
+}
+#subscription_data_tables .dt-column-order::before,
+#subscription_data_tables .dt-column-order::after{
+}
+#subscription_data_tables .view_sub_order{
+    white-space: nowrap;
+}
+div#subscription_data_tables_wrapper .col-12 {
+    width: 100%;
+    overflow-x: auto;
+   white-space: nowrap;
+}
+
+div#subscription_data_tables_wrapper .col-12::-webkit-scrollbar {
+    width: var(--sb-size);
+  }
+  
+  div#subscription_data_tables_wrapper .col-12::-webkit-scrollbar-track {
+    background: var(--sb-track-color);
+    border-radius: 3px;
+  }
+  
+  div#subscription_data_tables_wrapper .col-12::-webkit-scrollbar-thumb {
+    background: var(--sb-thumb-color);
+    border-radius: 3px;
+  }
+
+#subscription_data_tables_wrapper span.dt-column-order {
+    right: -2px;
+}
+div#subscription_data_tables_wrapper .page-item.active a.page-link {
+    background: #70af03;
+    border: 1px solid #70af03;
+}
+
+.active>.page-link, .page-link.active {
+  background: #70af03;
+  border: 1px solid #70af03;
+}
+
+.wp-core-ui .table_wrap .btn-info:hover {
+  background-color: #000;
+  color:#fff;
+}
+
+/* 26-03-2024===end*/
